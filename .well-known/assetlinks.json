@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.yuvindia.twa",
+        "sha256_cert_fingerprints": ["A4:3F:0E:D0:B8:CF:AB:F9:07:59:49:5D:B2:FA:DD:37:B7:84:0C:28:C3:DF:22:FB:6A:9D:18:4D:BA:DB:9C:66"]
+      }
+    }]
